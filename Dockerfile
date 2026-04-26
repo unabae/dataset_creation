@@ -21,10 +21,6 @@ done
 WORKDIR /comfyui
 
 # Download models into image
-RUN comfy model download \
-  --url "https://huggingface.co/HyperX-Sentience/Juggernaut-Reborn/resolve/main/juggernaut_reborn.safetensors?download=true" \
-  --relative-path models/checkpoints \
-  --filename juggernaut_reborn.safetensors
 
 RUN comfy model download \
   --url "https://huggingface.co/Comfy-Org/flux1-dev/resolve/main/flux1-dev-fp8.safetensors" \
